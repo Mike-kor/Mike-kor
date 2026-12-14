@@ -48,4 +48,4 @@
   <img alt="GitHub contribution graph snake animation" src="https://raw.githubusercontent.com/Mike-kor/Mike-kor/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
-<div align="center"><br/><sub>🌱 &nbsp; Built with curiosity by <strong>Mike Kor · INDANG SOFT</strong></sub></div>
+<div align="center"><br/><img src="assets/indang-succulent.svg" alt="INDANG SOFT 다육식물 로고" width="48" /><br/><sub>Built with curiosity by <strong>Mike Kor · INDANG SOFT</strong></sub></div>
