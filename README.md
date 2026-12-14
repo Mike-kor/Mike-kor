@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header-v2.svg" alt="Mike Kor · Indang Soft — Creating worlds worth exploring" width="100%" />
+  <img src="assets/studio-universe-header.png" alt="Mike Kor · Indang Soft — Creating worlds worth exploring" width="100%" />
   <br/><br/>
   <strong>안녕하세요. 작은 아이디어를 직접 플레이할 수 있는 세계로 만드는 Mike입니다.</strong><br/>
   게임을 기획하고, 만들고, 출시하며 다음 이야기를 실험합니다.
@@ -9,6 +9,8 @@
 </div>
 
 <br/>
+
+<div align="center"><img src="assets/mission-control.svg" alt="Mission control: Imagine, build, play, repeat" width="100%" /></div>
 
 ## 🐍 &nbsp; Mike’s Adventure Log
 
@@ -20,7 +22,7 @@
 </picture>
 
 
-## 🎮 &nbsp; Select your world
+## 🎮 &nbsp; SELECT YOUR WORLD
 
 각기 다른 규칙과 이야기를 가진 게임들. 이미지를 누르면 게임 소개 페이지로 이동합니다.
 
