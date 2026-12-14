@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.svg" alt="Mike Kor · Indang Soft — Creating worlds worth exploring" width="100%" />
+  <img src="assets/header-v2.svg" alt="Mike Kor · Indang Soft — Creating worlds worth exploring" width="100%" />
   <br/><br/>
   <strong>안녕하세요. 작은 아이디어를 직접 플레이할 수 있는 세계로 만드는 Mike입니다.</strong><br/>
   게임을 기획하고, 만들고, 출시하며 다음 이야기를 실험합니다.
@@ -10,7 +10,17 @@
 
 <br/>
 
-## 🎮 &nbsp; Worlds to play
+## 🐍 &nbsp; Mike’s Adventure Log
+
+매일의 커밋이 다음 세계를 만드는 발자국. 잔디밭을 가로지르는 작은 모험을 따라가 보세요.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mike-kor/Mike-kor/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="GitHub contribution graph snake animation" src="https://raw.githubusercontent.com/Mike-kor/Mike-kor/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+
+## 🎮 &nbsp; Select your world
 
 각기 다른 규칙과 이야기를 가진 게임들. 이미지를 누르면 게임 소개 페이지로 이동합니다.
 
@@ -29,7 +39,7 @@
 
 <br/>
 
-## ✦ &nbsp; What I make
+## ✦ &nbsp; Behind the worlds
 
 **게임과 인터랙티브 경험**을 기획하고 개발합니다. Godot과 웹 기술로 프로토타입을 빠르게 만들고, AI 도구와 음악을 창작 과정에 접목해 아이디어를 완성합니다.
 
@@ -40,12 +50,5 @@
   <img src="https://img.shields.io/badge/JavaScript-344b62?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
   <img src="https://img.shields.io/badge/AI%20%2B%20Creative%20Tools-344b62?style=flat-square" alt="AI and creative tools" />
 </p>
-
-## 🐍 &nbsp; Keep creating
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mike-kor/Mike-kor/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="GitHub contribution graph snake animation" src="https://raw.githubusercontent.com/Mike-kor/Mike-kor/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
 
 <div align="center"><br/><img src="assets/indang-succulent.svg" alt="INDANG SOFT 다육식물 로고" width="48" /><br/><sub>Built with curiosity by <strong>Mike Kor · INDANG SOFT</strong></sub></div>
