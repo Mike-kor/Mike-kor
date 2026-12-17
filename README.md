@@ -16,34 +16,34 @@
 
 <table>
 <tr>
+<td width="33%" valign="top"><img src="assets/games/fishwalk.png" alt="피쉬워크: 어디서나 AR 낚시" width="100%" /><br/><strong>피쉬워크 · FishWalk</strong><br/><sub>발밑이 바다가 되는 위치 기반 AR 낚시.</sub><br/><sub>스토어 공개 여부 확인 중</sub></td>
+<td width="33%" valign="top"><img src="assets/games/dont-leave-earth.png" alt="지구를 떠나지 마: 우적이가 등장하는 픽셀 호러 퍼즐" width="100%" /><br/><strong>지구를 떠나지 마 · 우적이</strong><br/><sub>수상한 우적이가 숨어 있는 픽셀 호러 퍼즐.</sub><br/><sub>스토어 공개 여부 확인 중</sub></td>
 <td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.indangsoft.chunma"><img src="assets/games/mukgeom.png" alt="묵검: 천마일대기" width="100%" /></a><br/><strong>묵검: 천마일대기</strong><br/><sub>무협의 세계를 걷는 천마의 이야기.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.indangsoft.chunma">Google Play ↗</a></td>
+</tr>
+<tr>
 <td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.mikekor.tailpivot"><img src="assets/games/tail-pivot.jpg" alt="말랑펫" width="100%" /></a><br/><strong>말랑펫</strong><br/><sub>귀여운 반려동물과 함께하는 포근한 시간.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.mikekor.tailpivot">Google Play ↗</a></td>
 <td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.mikekor.numeron"><img src="assets/games/numeron.png" alt="NUMERON · 숫자 생존 퍼즐" width="100%" /></a><br/><strong>NUMERON · 숫자 생존 퍼즐</strong><br/><sub>숫자를 연결하며 코어를 지키는 생존 퍼즐.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.mikekor.numeron">Google Play ↗</a></td>
+<td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.indangsoft.godstatistics"><img src="assets/games/god-statistics.png" alt="신과 통계" width="100%" /></a><br/><strong>신과 통계</strong><br/><sub>신점과 사주, 두 시선으로 만나는 운세.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.indangsoft.godstatistics">Google Play ↗</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.indangsoft.godstatistics"><img src="assets/games/god-statistics.png" alt="신과 통계" width="100%" /></a><br/><strong>신과 통계</strong><br/><sub>신점과 사주, 두 시선으로 만나는 운세.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.indangsoft.godstatistics">Google Play ↗</a></td>
 <td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.indangsoft.goldilocks"><img src="assets/games/goldilocks.png" alt="GOLDILOCKS: Planet Conquest" width="100%" /></a><br/><strong>GOLDILOCKS: Planet Conquest</strong><br/><sub>새로운 행성과 우주를 향한 도전.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.indangsoft.goldilocks">Google Play ↗</a></td>
 <td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.vectormud.afterglow"><img src="assets/games/tome-of-return.png" alt="귀환의 서" width="100%" /></a><br/><strong>귀환의 서</strong><br/><sub>글로 읽는 전투와 성장의 텍스트 RPG.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.vectormud.afterglow">Google Play ↗</a></td>
+<td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.indangsoft.drawsnowball"><img src="assets/games/snowball-apocalypse.png" alt="눈덩이 대재앙" width="100%" /></a><br/><strong>눈덩이 대재앙</strong><br/><sub>눈덩이와 함께 펼쳐지는 대재앙.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.indangsoft.drawsnowball">Google Play ↗</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.indangsoft.drawsnowball"><img src="assets/games/snowball-apocalypse.png" alt="눈덩이 대재앙" width="100%" /></a><br/><strong>눈덩이 대재앙</strong><br/><sub>눈덩이와 함께 펼쳐지는 대재앙.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.indangsoft.drawsnowball">Google Play ↗</a></td>
 <td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.indangsoft.aptmarket"><img src="assets/games/apt-market.png" alt="집값의 신: 한 달만 더" width="100%" /></a><br/><strong>집값의 신: 한 달만 더</strong><br/><sub>집값을 둘러싼 선택과 한 달의 이야기.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.indangsoft.aptmarket">Google Play ↗</a></td>
 <td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.mikekor.endlessedge"><img src="assets/games/endless-edge.png" alt="끝없는 칼날: 37번째 선장" width="100%" /></a><br/><strong>끝없는 칼날: 37번째 선장</strong><br/><sub>패링과 회피로 맞서는 다크 판타지 액션.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.mikekor.endlessedge">Google Play ↗</a></td>
+<td width="33%" valign="top"><img src="assets/games/isekai-idol.webp" alt="이세계 아이돌 키우기" width="100%" /><br/><strong>이세계 아이돌 키우기</strong><br/><sub>이세계에서 나만의 아이돌을 키우는 이야기.</sub><br/><sub>스토어 공개 여부 확인 중</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><img src="assets/games/isekai-idol.webp" alt="이세계 아이돌 키우기" width="100%" /><br/><strong>이세계 아이돌 키우기</strong><br/><sub>이세계에서 나만의 아이돌을 키우는 이야기.</sub><br/><sub>스토어 공개 여부 확인 중</sub></td>
 <td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.shootersurvival.app"><img src="assets/games/shooter-survival.png" alt="슈터서바이벌" width="100%" /></a><br/><strong>슈터서바이벌</strong><br/><sub>탄막을 피하고 무기를 조합하는 우주 생존 슈터.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.shootersurvival.app">Google Play ↗</a></td>
 <td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.indangsoft.quitverse"><img src="assets/games/quitverse.webp" alt="퇴사 좀 시켜줘!" width="100%" /></a><br/><strong>퇴사 좀 시켜줘!</strong><br/><sub>퇴사를 꿈꾸는 직장인의 이야기.</sub><br/><a href="https://play.google.com/store/apps/details?id=com.indangsoft.quitverse">Google Play ↗</a></td>
+<td width="33%" valign="top"><img src="assets/games/technoking.png" alt="테크노킹 · TECHNOKING" width="100%" /><br/><strong>테크노킹 · TECHNOKING</strong><br/><sub>화성을 향한 테크노킹의 도전.</sub><br/><sub>스토어 공개 여부 확인 중</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><img src="assets/games/technoking.png" alt="테크노킹 · TECHNOKING" width="100%" /><br/><strong>테크노킹 · TECHNOKING</strong><br/><sub>화성을 향한 테크노킹의 도전.</sub><br/><sub>스토어 공개 여부 확인 중</sub></td>
 <td width="33%" valign="top"><img src="assets/games/color-hunter.png" alt="색파라치" width="100%" /><br/><strong>색파라치</strong><br/><sub>눈으로 기억하고 카메라로 찾는 색깔 대결.</sub><br/><sub>스토어 공개 여부 확인 중</sub></td>
 <td width="33%" valign="top"><img src="assets/games/commander.png" alt="내가 총사령관" width="100%" /><br/><strong>내가 총사령관</strong><br/><sub>한 수로 전세를 바꾸는 턴제 전략.</sub><br/><sub>스토어 공개 여부 확인 중</sub></td>
-</tr>
-<tr>
 <td width="33%" valign="top"><a href="https://bamtiworld.vercel.app/"><img src="assets/games/bamtiworld.jpg" alt="밤티월드" width="100%" /></a><br/><strong>밤티월드</strong><br/><sub>밤티와 함께 만나는 웹 속 작은 세계.</sub><br/><a href="https://bamtiworld.vercel.app/">웹에서 만나기 ↗</a></td>
-<td width="33%"></td>
-<td width="33%"></td>
 </tr>
 </table>
 
